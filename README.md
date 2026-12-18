@@ -66,6 +66,7 @@ A collection of my LeetCode solutions, cleanly organized by topic and difficulty
 | [0098-validate-binary-search-tree](https://github.com/burnedpreadator/my-leetcode-solutions/tree/master/0098-validate-binary-search-tree) |
 | [0101-symmetric-tree](https://github.com/burnedpreadator/my-leetcode-solutions/tree/master/0101-symmetric-tree) |
 | [0230-kth-smallest-element-in-a-bst](https://github.com/burnedpreadator/my-leetcode-solutions/tree/master/0230-kth-smallest-element-in-a-bst) |
+| [0341-flatten-nested-list-iterator](https://github.com/burnedpreadator/my-leetcode-solutions/tree/master/0341-flatten-nested-list-iterator) |
 | [0417-pacific-atlantic-water-flow](https://github.com/burnedpreadator/my-leetcode-solutions/tree/master/0417-pacific-atlantic-water-flow) |
 | [0785-is-graph-bipartite](https://github.com/burnedpreadator/my-leetcode-solutions/tree/master/0785-is-graph-bipartite) |
 | [0841-keys-and-rooms](https://github.com/burnedpreadator/my-leetcode-solutions/tree/master/0841-keys-and-rooms) |
@@ -113,6 +114,7 @@ A collection of my LeetCode solutions, cleanly organized by topic and difficulty
 | ------- |
 | [0020-valid-parentheses](https://github.com/burnedpreadator/my-leetcode-solutions/tree/master/0020-valid-parentheses) |
 | [0173-binary-search-tree-iterator](https://github.com/burnedpreadator/my-leetcode-solutions/tree/master/0173-binary-search-tree-iterator) |
+| [0341-flatten-nested-list-iterator](https://github.com/burnedpreadator/my-leetcode-solutions/tree/master/0341-flatten-nested-list-iterator) |
 ## Bracket Sequences
 |  |
 | ------- |
@@ -192,6 +194,7 @@ A collection of my LeetCode solutions, cleanly organized by topic and difficulty
 | [0103-binary-tree-zigzag-level-order-traversal](https://github.com/burnedpreadator/my-leetcode-solutions/tree/master/0103-binary-tree-zigzag-level-order-traversal) |
 | [0173-binary-search-tree-iterator](https://github.com/burnedpreadator/my-leetcode-solutions/tree/master/0173-binary-search-tree-iterator) |
 | [0230-kth-smallest-element-in-a-bst](https://github.com/burnedpreadator/my-leetcode-solutions/tree/master/0230-kth-smallest-element-in-a-bst) |
+| [0341-flatten-nested-list-iterator](https://github.com/burnedpreadator/my-leetcode-solutions/tree/master/0341-flatten-nested-list-iterator) |
 ## Binary Search Tree
 |  |
 | ------- |
@@ -247,10 +250,16 @@ A collection of my LeetCode solutions, cleanly organized by topic and difficulty
 | ------- |
 | [0173-binary-search-tree-iterator](https://github.com/burnedpreadator/my-leetcode-solutions/tree/master/0173-binary-search-tree-iterator) |
 | [0284-peeking-iterator](https://github.com/burnedpreadator/my-leetcode-solutions/tree/master/0284-peeking-iterator) |
+| [0341-flatten-nested-list-iterator](https://github.com/burnedpreadator/my-leetcode-solutions/tree/master/0341-flatten-nested-list-iterator) |
 | [0981-time-based-key-value-store](https://github.com/burnedpreadator/my-leetcode-solutions/tree/master/0981-time-based-key-value-store) |
 ## Iterator
 |  |
 | ------- |
 | [0173-binary-search-tree-iterator](https://github.com/burnedpreadator/my-leetcode-solutions/tree/master/0173-binary-search-tree-iterator) |
 | [0284-peeking-iterator](https://github.com/burnedpreadator/my-leetcode-solutions/tree/master/0284-peeking-iterator) |
+| [0341-flatten-nested-list-iterator](https://github.com/burnedpreadator/my-leetcode-solutions/tree/master/0341-flatten-nested-list-iterator) |
+## Queue
+|  |
+| ------- |
+| [0341-flatten-nested-list-iterator](https://github.com/burnedpreadator/my-leetcode-solutions/tree/master/0341-flatten-nested-list-iterator) |
 <!---LeetCode Topics End-->
