@@ -165,6 +165,7 @@ A collection of my LeetCode solutions, cleanly organized by topic and difficulty
 ## Hash Table
 |  |
 | ------- |
+| [0146-lru-cache](https://github.com/burnedpreadator/my-leetcode-solutions/tree/master/0146-lru-cache) |
 | [0169-majority-element](https://github.com/burnedpreadator/my-leetcode-solutions/tree/master/0169-majority-element) |
 | [0229-majority-element-ii](https://github.com/burnedpreadator/my-leetcode-solutions/tree/master/0229-majority-element-ii) |
 | [0981-time-based-key-value-store](https://github.com/burnedpreadator/my-leetcode-solutions/tree/master/0981-time-based-key-value-store) |
@@ -214,6 +215,7 @@ A collection of my LeetCode solutions, cleanly organized by topic and difficulty
 | ------- |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/burnedpreadator/my-leetcode-solutions/tree/master/0019-remove-nth-node-from-end-of-list) |
 | [0024-swap-nodes-in-pairs](https://github.com/burnedpreadator/my-leetcode-solutions/tree/master/0024-swap-nodes-in-pairs) |
+| [0146-lru-cache](https://github.com/burnedpreadator/my-leetcode-solutions/tree/master/0146-lru-cache) |
 | [0237-delete-node-in-a-linked-list](https://github.com/burnedpreadator/my-leetcode-solutions/tree/master/0237-delete-node-in-a-linked-list) |
 ## Heap (Priority Queue)
 |  |
@@ -248,6 +250,7 @@ A collection of my LeetCode solutions, cleanly organized by topic and difficulty
 ## Design
 |  |
 | ------- |
+| [0146-lru-cache](https://github.com/burnedpreadator/my-leetcode-solutions/tree/master/0146-lru-cache) |
 | [0173-binary-search-tree-iterator](https://github.com/burnedpreadator/my-leetcode-solutions/tree/master/0173-binary-search-tree-iterator) |
 | [0284-peeking-iterator](https://github.com/burnedpreadator/my-leetcode-solutions/tree/master/0284-peeking-iterator) |
 | [0341-flatten-nested-list-iterator](https://github.com/burnedpreadator/my-leetcode-solutions/tree/master/0341-flatten-nested-list-iterator) |
@@ -262,4 +265,8 @@ A collection of my LeetCode solutions, cleanly organized by topic and difficulty
 |  |
 | ------- |
 | [0341-flatten-nested-list-iterator](https://github.com/burnedpreadator/my-leetcode-solutions/tree/master/0341-flatten-nested-list-iterator) |
+## Doubly-Linked List
+|  |
+| ------- |
+| [0146-lru-cache](https://github.com/burnedpreadator/my-leetcode-solutions/tree/master/0146-lru-cache) |
 <!---LeetCode Topics End-->
