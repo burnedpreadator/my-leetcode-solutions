@@ -33,6 +33,7 @@ A collection of my LeetCode solutions, cleanly organized by topic and difficulty
 | [0540-single-element-in-a-sorted-array](https://github.com/burnedpreadator/my-leetcode-solutions/tree/master/0540-single-element-in-a-sorted-array) |
 | [0704-binary-search](https://github.com/burnedpreadator/my-leetcode-solutions/tree/master/0704-binary-search) |
 | [0875-koko-eating-bananas](https://github.com/burnedpreadator/my-leetcode-solutions/tree/master/0875-koko-eating-bananas) |
+| [0981-time-based-key-value-store](https://github.com/burnedpreadator/my-leetcode-solutions/tree/master/0981-time-based-key-value-store) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -46,6 +47,7 @@ A collection of my LeetCode solutions, cleanly organized by topic and difficulty
 | [0020-valid-parentheses](https://github.com/burnedpreadator/my-leetcode-solutions/tree/master/0020-valid-parentheses) |
 | [0079-word-search](https://github.com/burnedpreadator/my-leetcode-solutions/tree/master/0079-word-search) |
 | [0093-restore-ip-addresses](https://github.com/burnedpreadator/my-leetcode-solutions/tree/master/0093-restore-ip-addresses) |
+| [0981-time-based-key-value-store](https://github.com/burnedpreadator/my-leetcode-solutions/tree/master/0981-time-based-key-value-store) |
 | [1079-letter-tile-possibilities](https://github.com/burnedpreadator/my-leetcode-solutions/tree/master/1079-letter-tile-possibilities) |
 | [1143-longest-common-subsequence](https://github.com/burnedpreadator/my-leetcode-solutions/tree/master/1143-longest-common-subsequence) |
 ## Backtracking
@@ -161,6 +163,7 @@ A collection of my LeetCode solutions, cleanly organized by topic and difficulty
 | ------- |
 | [0169-majority-element](https://github.com/burnedpreadator/my-leetcode-solutions/tree/master/0169-majority-element) |
 | [0229-majority-element-ii](https://github.com/burnedpreadator/my-leetcode-solutions/tree/master/0229-majority-element-ii) |
+| [0981-time-based-key-value-store](https://github.com/burnedpreadator/my-leetcode-solutions/tree/master/0981-time-based-key-value-store) |
 | [1079-letter-tile-possibilities](https://github.com/burnedpreadator/my-leetcode-solutions/tree/master/1079-letter-tile-possibilities) |
 ## Counting
 |  |
@@ -234,4 +237,8 @@ A collection of my LeetCode solutions, cleanly organized by topic and difficulty
 |  |
 | ------- |
 | [0416-partition-equal-subset-sum](https://github.com/burnedpreadator/my-leetcode-solutions/tree/master/0416-partition-equal-subset-sum) |
+## Design
+|  |
+| ------- |
+| [0981-time-based-key-value-store](https://github.com/burnedpreadator/my-leetcode-solutions/tree/master/0981-time-based-key-value-store) |
 <!---LeetCode Topics End-->
