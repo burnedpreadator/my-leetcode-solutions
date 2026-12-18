@@ -15,6 +15,7 @@ A collection of my LeetCode solutions, cleanly organized by topic and difficulty
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/burnedpreadator/my-leetcode-solutions/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0169-majority-element](https://github.com/burnedpreadator/my-leetcode-solutions/tree/master/0169-majority-element) |
 | [0229-majority-element-ii](https://github.com/burnedpreadator/my-leetcode-solutions/tree/master/0229-majority-element-ii) |
+| [0284-peeking-iterator](https://github.com/burnedpreadator/my-leetcode-solutions/tree/master/0284-peeking-iterator) |
 | [0416-partition-equal-subset-sum](https://github.com/burnedpreadator/my-leetcode-solutions/tree/master/0416-partition-equal-subset-sum) |
 | [0417-pacific-atlantic-water-flow](https://github.com/burnedpreadator/my-leetcode-solutions/tree/master/0417-pacific-atlantic-water-flow) |
 | [0435-non-overlapping-intervals](https://github.com/burnedpreadator/my-leetcode-solutions/tree/master/0435-non-overlapping-intervals) |
@@ -240,5 +241,10 @@ A collection of my LeetCode solutions, cleanly organized by topic and difficulty
 ## Design
 |  |
 | ------- |
+| [0284-peeking-iterator](https://github.com/burnedpreadator/my-leetcode-solutions/tree/master/0284-peeking-iterator) |
 | [0981-time-based-key-value-store](https://github.com/burnedpreadator/my-leetcode-solutions/tree/master/0981-time-based-key-value-store) |
+## Iterator
+|  |
+| ------- |
+| [0284-peeking-iterator](https://github.com/burnedpreadator/my-leetcode-solutions/tree/master/0284-peeking-iterator) |
 <!---LeetCode Topics End-->
