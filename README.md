@@ -25,6 +25,7 @@ A collection of my LeetCode solutions, cleanly organized by topic and difficulty
 | [0698-partition-to-k-equal-sum-subsets](https://github.com/burnedpreadator/my-leetcode-solutions/tree/master/0698-partition-to-k-equal-sum-subsets) |
 | [0704-binary-search](https://github.com/burnedpreadator/my-leetcode-solutions/tree/master/0704-binary-search) |
 | [0875-koko-eating-bananas](https://github.com/burnedpreadator/my-leetcode-solutions/tree/master/0875-koko-eating-bananas) |
+| [0900-rle-iterator](https://github.com/burnedpreadator/my-leetcode-solutions/tree/master/0900-rle-iterator) |
 | [1046-last-stone-weight](https://github.com/burnedpreadator/my-leetcode-solutions/tree/master/1046-last-stone-weight) |
 ## Binary Search
 |  |
@@ -175,6 +176,7 @@ A collection of my LeetCode solutions, cleanly organized by topic and difficulty
 | ------- |
 | [0169-majority-element](https://github.com/burnedpreadator/my-leetcode-solutions/tree/master/0169-majority-element) |
 | [0229-majority-element-ii](https://github.com/burnedpreadator/my-leetcode-solutions/tree/master/0229-majority-element-ii) |
+| [0900-rle-iterator](https://github.com/burnedpreadator/my-leetcode-solutions/tree/master/0900-rle-iterator) |
 | [1079-letter-tile-possibilities](https://github.com/burnedpreadator/my-leetcode-solutions/tree/master/1079-letter-tile-possibilities) |
 ## Boyer–Moore Majority Vote Algorithm
 |  |
@@ -254,6 +256,7 @@ A collection of my LeetCode solutions, cleanly organized by topic and difficulty
 | [0173-binary-search-tree-iterator](https://github.com/burnedpreadator/my-leetcode-solutions/tree/master/0173-binary-search-tree-iterator) |
 | [0284-peeking-iterator](https://github.com/burnedpreadator/my-leetcode-solutions/tree/master/0284-peeking-iterator) |
 | [0341-flatten-nested-list-iterator](https://github.com/burnedpreadator/my-leetcode-solutions/tree/master/0341-flatten-nested-list-iterator) |
+| [0900-rle-iterator](https://github.com/burnedpreadator/my-leetcode-solutions/tree/master/0900-rle-iterator) |
 | [0981-time-based-key-value-store](https://github.com/burnedpreadator/my-leetcode-solutions/tree/master/0981-time-based-key-value-store) |
 ## Iterator
 |  |
@@ -261,6 +264,7 @@ A collection of my LeetCode solutions, cleanly organized by topic and difficulty
 | [0173-binary-search-tree-iterator](https://github.com/burnedpreadator/my-leetcode-solutions/tree/master/0173-binary-search-tree-iterator) |
 | [0284-peeking-iterator](https://github.com/burnedpreadator/my-leetcode-solutions/tree/master/0284-peeking-iterator) |
 | [0341-flatten-nested-list-iterator](https://github.com/burnedpreadator/my-leetcode-solutions/tree/master/0341-flatten-nested-list-iterator) |
+| [0900-rle-iterator](https://github.com/burnedpreadator/my-leetcode-solutions/tree/master/0900-rle-iterator) |
 ## Queue
 |  |
 | ------- |
