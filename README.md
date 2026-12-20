@@ -52,6 +52,7 @@ A collection of my LeetCode solutions, cleanly organized by topic and difficulty
 | [0981-time-based-key-value-store](https://github.com/burnedpreadator/my-leetcode-solutions/tree/master/0981-time-based-key-value-store) |
 | [1079-letter-tile-possibilities](https://github.com/burnedpreadator/my-leetcode-solutions/tree/master/1079-letter-tile-possibilities) |
 | [1143-longest-common-subsequence](https://github.com/burnedpreadator/my-leetcode-solutions/tree/master/1143-longest-common-subsequence) |
+| [1286-iterator-for-combination](https://github.com/burnedpreadator/my-leetcode-solutions/tree/master/1286-iterator-for-combination) |
 ## Backtracking
 |  |
 | ------- |
@@ -60,6 +61,7 @@ A collection of my LeetCode solutions, cleanly organized by topic and difficulty
 | [0473-matchsticks-to-square](https://github.com/burnedpreadator/my-leetcode-solutions/tree/master/0473-matchsticks-to-square) |
 | [0698-partition-to-k-equal-sum-subsets](https://github.com/burnedpreadator/my-leetcode-solutions/tree/master/0698-partition-to-k-equal-sum-subsets) |
 | [1079-letter-tile-possibilities](https://github.com/burnedpreadator/my-leetcode-solutions/tree/master/1079-letter-tile-possibilities) |
+| [1286-iterator-for-combination](https://github.com/burnedpreadator/my-leetcode-solutions/tree/master/1286-iterator-for-combination) |
 ## Depth-First Search
 |  |
 | ------- |
@@ -258,6 +260,7 @@ A collection of my LeetCode solutions, cleanly organized by topic and difficulty
 | [0341-flatten-nested-list-iterator](https://github.com/burnedpreadator/my-leetcode-solutions/tree/master/0341-flatten-nested-list-iterator) |
 | [0900-rle-iterator](https://github.com/burnedpreadator/my-leetcode-solutions/tree/master/0900-rle-iterator) |
 | [0981-time-based-key-value-store](https://github.com/burnedpreadator/my-leetcode-solutions/tree/master/0981-time-based-key-value-store) |
+| [1286-iterator-for-combination](https://github.com/burnedpreadator/my-leetcode-solutions/tree/master/1286-iterator-for-combination) |
 ## Iterator
 |  |
 | ------- |
@@ -265,6 +268,7 @@ A collection of my LeetCode solutions, cleanly organized by topic and difficulty
 | [0284-peeking-iterator](https://github.com/burnedpreadator/my-leetcode-solutions/tree/master/0284-peeking-iterator) |
 | [0341-flatten-nested-list-iterator](https://github.com/burnedpreadator/my-leetcode-solutions/tree/master/0341-flatten-nested-list-iterator) |
 | [0900-rle-iterator](https://github.com/burnedpreadator/my-leetcode-solutions/tree/master/0900-rle-iterator) |
+| [1286-iterator-for-combination](https://github.com/burnedpreadator/my-leetcode-solutions/tree/master/1286-iterator-for-combination) |
 ## Queue
 |  |
 | ------- |
