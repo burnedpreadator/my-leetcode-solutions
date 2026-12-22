@@ -171,6 +171,7 @@ A collection of my LeetCode solutions, cleanly organized by topic and difficulty
 | [0146-lru-cache](https://github.com/burnedpreadator/my-leetcode-solutions/tree/master/0146-lru-cache) |
 | [0169-majority-element](https://github.com/burnedpreadator/my-leetcode-solutions/tree/master/0169-majority-element) |
 | [0229-majority-element-ii](https://github.com/burnedpreadator/my-leetcode-solutions/tree/master/0229-majority-element-ii) |
+| [0460-lfu-cache](https://github.com/burnedpreadator/my-leetcode-solutions/tree/master/0460-lfu-cache) |
 | [0981-time-based-key-value-store](https://github.com/burnedpreadator/my-leetcode-solutions/tree/master/0981-time-based-key-value-store) |
 | [1079-letter-tile-possibilities](https://github.com/burnedpreadator/my-leetcode-solutions/tree/master/1079-letter-tile-possibilities) |
 ## Counting
@@ -221,6 +222,7 @@ A collection of my LeetCode solutions, cleanly organized by topic and difficulty
 | [0024-swap-nodes-in-pairs](https://github.com/burnedpreadator/my-leetcode-solutions/tree/master/0024-swap-nodes-in-pairs) |
 | [0146-lru-cache](https://github.com/burnedpreadator/my-leetcode-solutions/tree/master/0146-lru-cache) |
 | [0237-delete-node-in-a-linked-list](https://github.com/burnedpreadator/my-leetcode-solutions/tree/master/0237-delete-node-in-a-linked-list) |
+| [0460-lfu-cache](https://github.com/burnedpreadator/my-leetcode-solutions/tree/master/0460-lfu-cache) |
 ## Heap (Priority Queue)
 |  |
 | ------- |
@@ -258,6 +260,7 @@ A collection of my LeetCode solutions, cleanly organized by topic and difficulty
 | [0173-binary-search-tree-iterator](https://github.com/burnedpreadator/my-leetcode-solutions/tree/master/0173-binary-search-tree-iterator) |
 | [0284-peeking-iterator](https://github.com/burnedpreadator/my-leetcode-solutions/tree/master/0284-peeking-iterator) |
 | [0341-flatten-nested-list-iterator](https://github.com/burnedpreadator/my-leetcode-solutions/tree/master/0341-flatten-nested-list-iterator) |
+| [0460-lfu-cache](https://github.com/burnedpreadator/my-leetcode-solutions/tree/master/0460-lfu-cache) |
 | [0900-rle-iterator](https://github.com/burnedpreadator/my-leetcode-solutions/tree/master/0900-rle-iterator) |
 | [0981-time-based-key-value-store](https://github.com/burnedpreadator/my-leetcode-solutions/tree/master/0981-time-based-key-value-store) |
 | [1286-iterator-for-combination](https://github.com/burnedpreadator/my-leetcode-solutions/tree/master/1286-iterator-for-combination) |
@@ -277,4 +280,5 @@ A collection of my LeetCode solutions, cleanly organized by topic and difficulty
 |  |
 | ------- |
 | [0146-lru-cache](https://github.com/burnedpreadator/my-leetcode-solutions/tree/master/0146-lru-cache) |
+| [0460-lfu-cache](https://github.com/burnedpreadator/my-leetcode-solutions/tree/master/0460-lfu-cache) |
 <!---LeetCode Topics End-->
