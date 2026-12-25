@@ -1,49 +1,46 @@
 class Solution {
+    public List<List<Integer>> list = new ArrayList<>();
+    private static final int[][] dirs = {{1, 0}, {-1, 0}, {0, 1}, {0, -1}};
     public List<List<Integer>> pacificAtlantic(int[][] heights) {
-        List<List<Integer>> result = new ArrayList<>();
-        if(heights == null || heights.length == 0 || heights[0].length == 0){
-            return result;
+        int rows = heights.length;
+        int cols = heights[0].length;
+        System.out.println("r-> " + rows+ " c-> "+ cols);
+        boolean[][] pacific = new boolean[rows][cols];
+        boolean[][] atlantic = new boolean[rows][cols];
+
+        for (int c=0; c<cols; c++){
+            dfs(heights, pacific, 0, c, heights[0][c]);
+            dfs(heights, atlantic, rows-1, c, heights[rows-1][c]);
         }
 
-        int m = heights.length;
-        int n = heights[0].length;
-
-        boolean[][] pacificReachable = new boolean[m][n];
-        boolean[][] atlanticReachable = new boolean[m][n];
-
-        for(int c=0; c<n; c++){
-            dfs(0, c, heights, pacificReachable, heights[0][c]);
-            dfs(m-1, c, heights, atlanticReachable, heights[m-1][c]);
+        for(int r=0; r<rows; r++){
+            dfs(heights, pacific, r, 0, heights[r][0]);
+            dfs(heights, atlantic, r, cols-1, heights[r][cols-1]);
         }
 
-        for(int r=0; r<m; r++){
-            dfs(r, 0, heights, pacificReachable, heights[r][0]);
-            dfs(r, n-1, heights, atlanticReachable, heights[r][n-1]);
-        }
-
-        for(int r=0; r<m; r++){
-            for(int c=0; c<n; c++){
-                if(pacificReachable[r][c] && atlanticReachable[r][c]){
-                    result.add(Arrays.asList(r, c));
+        for(int r=0; r<rows;r++){
+            for(int c=0; c<cols; c++){
+                if(pacific[r][c] && atlantic[r][c]){
+                    list.add(List.of(r, c));
                 }
             }
         }
 
-        return result;
+        return list;
     }
 
-    private void dfs(int r, int c, int[][] heights, boolean[][] reachable, int prevheight){
-        int m = heights.length;
-        int n = heights[0].length;
-        
-        if(r<0 || r >= m || c < 0 || c >= n || reachable[r][c] || heights[r][c]<prevheight){
+    public void dfs(int[][] heights, boolean[][] reachable, int r, int c, int prevHeight){
+        if(r<0 || r>=heights.length || c<0 || c>=heights[0].length){
             return;
         }
 
+        if(reachable[r][c] || heights[r][c] < prevHeight){
+            return;
+        }
         reachable[r][c] = true;
-        dfs(r-1, c, heights, reachable, heights[r][c]);
-        dfs(r+1, c, heights, reachable, heights[r][c]);
-        dfs(r, c-1, heights, reachable, heights[r][c]);
-        dfs(r, c+1, heights, reachable, heights[r][c]);
+
+        for(int[] d:dirs){
+            dfs(heights, reachable, r+d[0], c+d[1], heights[r][c]);
+        }
     }
 }
