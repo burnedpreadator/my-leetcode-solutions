@@ -22,6 +22,7 @@ A collection of my LeetCode solutions, cleanly organized by topic and difficulty
 | [0435-non-overlapping-intervals](https://github.com/burnedpreadator/my-leetcode-solutions/tree/master/0435-non-overlapping-intervals) |
 | [0452-minimum-number-of-arrows-to-burst-balloons](https://github.com/burnedpreadator/my-leetcode-solutions/tree/master/0452-minimum-number-of-arrows-to-burst-balloons) |
 | [0473-matchsticks-to-square](https://github.com/burnedpreadator/my-leetcode-solutions/tree/master/0473-matchsticks-to-square) |
+| [0494-target-sum](https://github.com/burnedpreadator/my-leetcode-solutions/tree/master/0494-target-sum) |
 | [0540-single-element-in-a-sorted-array](https://github.com/burnedpreadator/my-leetcode-solutions/tree/master/0540-single-element-in-a-sorted-array) |
 | [0698-partition-to-k-equal-sum-subsets](https://github.com/burnedpreadator/my-leetcode-solutions/tree/master/0698-partition-to-k-equal-sum-subsets) |
 | [0704-binary-search](https://github.com/burnedpreadator/my-leetcode-solutions/tree/master/0704-binary-search) |
@@ -61,6 +62,7 @@ A collection of my LeetCode solutions, cleanly organized by topic and difficulty
 | [0079-word-search](https://github.com/burnedpreadator/my-leetcode-solutions/tree/master/0079-word-search) |
 | [0093-restore-ip-addresses](https://github.com/burnedpreadator/my-leetcode-solutions/tree/master/0093-restore-ip-addresses) |
 | [0473-matchsticks-to-square](https://github.com/burnedpreadator/my-leetcode-solutions/tree/master/0473-matchsticks-to-square) |
+| [0494-target-sum](https://github.com/burnedpreadator/my-leetcode-solutions/tree/master/0494-target-sum) |
 | [0698-partition-to-k-equal-sum-subsets](https://github.com/burnedpreadator/my-leetcode-solutions/tree/master/0698-partition-to-k-equal-sum-subsets) |
 | [1079-letter-tile-possibilities](https://github.com/burnedpreadator/my-leetcode-solutions/tree/master/1079-letter-tile-possibilities) |
 | [1286-iterator-for-combination](https://github.com/burnedpreadator/my-leetcode-solutions/tree/master/1286-iterator-for-combination) |
@@ -149,6 +151,7 @@ A collection of my LeetCode solutions, cleanly organized by topic and difficulty
 | [0416-partition-equal-subset-sum](https://github.com/burnedpreadator/my-leetcode-solutions/tree/master/0416-partition-equal-subset-sum) |
 | [0435-non-overlapping-intervals](https://github.com/burnedpreadator/my-leetcode-solutions/tree/master/0435-non-overlapping-intervals) |
 | [0473-matchsticks-to-square](https://github.com/burnedpreadator/my-leetcode-solutions/tree/master/0473-matchsticks-to-square) |
+| [0494-target-sum](https://github.com/burnedpreadator/my-leetcode-solutions/tree/master/0494-target-sum) |
 | [0698-partition-to-k-equal-sum-subsets](https://github.com/burnedpreadator/my-leetcode-solutions/tree/master/0698-partition-to-k-equal-sum-subsets) |
 | [1143-longest-common-subsequence](https://github.com/burnedpreadator/my-leetcode-solutions/tree/master/1143-longest-common-subsequence) |
 ## Longest Common Subsequence
@@ -258,10 +261,12 @@ A collection of my LeetCode solutions, cleanly organized by topic and difficulty
 |  |
 | ------- |
 | [0416-partition-equal-subset-sum](https://github.com/burnedpreadator/my-leetcode-solutions/tree/master/0416-partition-equal-subset-sum) |
+| [0494-target-sum](https://github.com/burnedpreadator/my-leetcode-solutions/tree/master/0494-target-sum) |
 ## 0-1 Knapsack
 |  |
 | ------- |
 | [0416-partition-equal-subset-sum](https://github.com/burnedpreadator/my-leetcode-solutions/tree/master/0416-partition-equal-subset-sum) |
+| [0494-target-sum](https://github.com/burnedpreadator/my-leetcode-solutions/tree/master/0494-target-sum) |
 ## Design
 |  |
 | ------- |
