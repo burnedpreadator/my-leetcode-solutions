@@ -52,6 +52,7 @@ A collection of my LeetCode solutions, cleanly organized by topic and difficulty
 | [0020-valid-parentheses](https://github.com/burnedpreadator/my-leetcode-solutions/tree/master/0020-valid-parentheses) |
 | [0079-word-search](https://github.com/burnedpreadator/my-leetcode-solutions/tree/master/0079-word-search) |
 | [0093-restore-ip-addresses](https://github.com/burnedpreadator/my-leetcode-solutions/tree/master/0093-restore-ip-addresses) |
+| [0767-reorganize-string](https://github.com/burnedpreadator/my-leetcode-solutions/tree/master/0767-reorganize-string) |
 | [0981-time-based-key-value-store](https://github.com/burnedpreadator/my-leetcode-solutions/tree/master/0981-time-based-key-value-store) |
 | [1079-letter-tile-possibilities](https://github.com/burnedpreadator/my-leetcode-solutions/tree/master/1079-letter-tile-possibilities) |
 | [1143-longest-common-subsequence](https://github.com/burnedpreadator/my-leetcode-solutions/tree/master/1143-longest-common-subsequence) |
@@ -144,6 +145,7 @@ A collection of my LeetCode solutions, cleanly organized by topic and difficulty
 | [0229-majority-element-ii](https://github.com/burnedpreadator/my-leetcode-solutions/tree/master/0229-majority-element-ii) |
 | [0435-non-overlapping-intervals](https://github.com/burnedpreadator/my-leetcode-solutions/tree/master/0435-non-overlapping-intervals) |
 | [0452-minimum-number-of-arrows-to-burst-balloons](https://github.com/burnedpreadator/my-leetcode-solutions/tree/master/0452-minimum-number-of-arrows-to-burst-balloons) |
+| [0767-reorganize-string](https://github.com/burnedpreadator/my-leetcode-solutions/tree/master/0767-reorganize-string) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -180,6 +182,7 @@ A collection of my LeetCode solutions, cleanly organized by topic and difficulty
 | [0169-majority-element](https://github.com/burnedpreadator/my-leetcode-solutions/tree/master/0169-majority-element) |
 | [0229-majority-element-ii](https://github.com/burnedpreadator/my-leetcode-solutions/tree/master/0229-majority-element-ii) |
 | [0460-lfu-cache](https://github.com/burnedpreadator/my-leetcode-solutions/tree/master/0460-lfu-cache) |
+| [0767-reorganize-string](https://github.com/burnedpreadator/my-leetcode-solutions/tree/master/0767-reorganize-string) |
 | [0981-time-based-key-value-store](https://github.com/burnedpreadator/my-leetcode-solutions/tree/master/0981-time-based-key-value-store) |
 | [1079-letter-tile-possibilities](https://github.com/burnedpreadator/my-leetcode-solutions/tree/master/1079-letter-tile-possibilities) |
 ## Counting
@@ -187,6 +190,7 @@ A collection of my LeetCode solutions, cleanly organized by topic and difficulty
 | ------- |
 | [0169-majority-element](https://github.com/burnedpreadator/my-leetcode-solutions/tree/master/0169-majority-element) |
 | [0229-majority-element-ii](https://github.com/burnedpreadator/my-leetcode-solutions/tree/master/0229-majority-element-ii) |
+| [0767-reorganize-string](https://github.com/burnedpreadator/my-leetcode-solutions/tree/master/0767-reorganize-string) |
 | [0900-rle-iterator](https://github.com/burnedpreadator/my-leetcode-solutions/tree/master/0900-rle-iterator) |
 | [1079-letter-tile-possibilities](https://github.com/burnedpreadator/my-leetcode-solutions/tree/master/1079-letter-tile-possibilities) |
 ## Boyer–Moore Majority Vote Algorithm
@@ -200,6 +204,7 @@ A collection of my LeetCode solutions, cleanly organized by topic and difficulty
 | [0011-container-with-most-water](https://github.com/burnedpreadator/my-leetcode-solutions/tree/master/0011-container-with-most-water) |
 | [0435-non-overlapping-intervals](https://github.com/burnedpreadator/my-leetcode-solutions/tree/master/0435-non-overlapping-intervals) |
 | [0452-minimum-number-of-arrows-to-burst-balloons](https://github.com/burnedpreadator/my-leetcode-solutions/tree/master/0452-minimum-number-of-arrows-to-burst-balloons) |
+| [0767-reorganize-string](https://github.com/burnedpreadator/my-leetcode-solutions/tree/master/0767-reorganize-string) |
 ## Tree
 |  |
 | ------- |
@@ -238,6 +243,7 @@ A collection of my LeetCode solutions, cleanly organized by topic and difficulty
 ## Heap (Priority Queue)
 |  |
 | ------- |
+| [0767-reorganize-string](https://github.com/burnedpreadator/my-leetcode-solutions/tree/master/0767-reorganize-string) |
 | [1046-last-stone-weight](https://github.com/burnedpreadator/my-leetcode-solutions/tree/master/1046-last-stone-weight) |
 ## Recursion
 |  |
