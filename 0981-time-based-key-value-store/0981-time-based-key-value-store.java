@@ -1,15 +1,14 @@
 class TimeMap {
     private static class Pair{
-        public String value = null;
         public int timestamp = 0;
+        public String value = null;
 
         public Pair(int timestamp, String value){
-            this.value = value;
             this.timestamp = timestamp;
+            this.value = value;
         }
     }
-
-    private Map<String, List<Pair>> map;
+    public Map<String, List<Pair>> map;
 
     public TimeMap() {
         map = new HashMap<>();
@@ -24,21 +23,18 @@ class TimeMap {
         if(!map.containsKey(key)){
             return "";
         }
-        List<Pair> list = map.get(key);
+        List<Pair> plist = map.get(key);
         int left = 0;
-        int right = list.size()-1;
+        int right = plist.size()-1;
         String result = "";
-
-        while (left <= right){
+        while(left<=right){
             int mid = left+(right-left)/2;
-            
-            if(list.get(mid).timestamp <= timestamp){
-                result = list.get(mid).value;
-                left = mid+1;
-            } else {
-                right = mid-1;
+            if(plist.get(mid).timestamp <= timestamp){
+                result = plist.get(mid).value;
+                left=mid+1;
+            }else{
+                right=mid-1;
             }
-
         }
 
         return result;
