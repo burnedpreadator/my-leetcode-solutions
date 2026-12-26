@@ -51,6 +51,7 @@ A collection of my LeetCode solutions, cleanly organized by topic and difficulty
 | [0014-longest-common-prefix](https://github.com/burnedpreadator/my-leetcode-solutions/tree/master/0014-longest-common-prefix) |
 | [0020-valid-parentheses](https://github.com/burnedpreadator/my-leetcode-solutions/tree/master/0020-valid-parentheses) |
 | [0079-word-search](https://github.com/burnedpreadator/my-leetcode-solutions/tree/master/0079-word-search) |
+| [0091-decode-ways](https://github.com/burnedpreadator/my-leetcode-solutions/tree/master/0091-decode-ways) |
 | [0093-restore-ip-addresses](https://github.com/burnedpreadator/my-leetcode-solutions/tree/master/0093-restore-ip-addresses) |
 | [0767-reorganize-string](https://github.com/burnedpreadator/my-leetcode-solutions/tree/master/0767-reorganize-string) |
 | [0981-time-based-key-value-store](https://github.com/burnedpreadator/my-leetcode-solutions/tree/master/0981-time-based-key-value-store) |
@@ -150,6 +151,7 @@ A collection of my LeetCode solutions, cleanly organized by topic and difficulty
 |  |
 | ------- |
 | [0062-unique-paths](https://github.com/burnedpreadator/my-leetcode-solutions/tree/master/0062-unique-paths) |
+| [0091-decode-ways](https://github.com/burnedpreadator/my-leetcode-solutions/tree/master/0091-decode-ways) |
 | [0416-partition-equal-subset-sum](https://github.com/burnedpreadator/my-leetcode-solutions/tree/master/0416-partition-equal-subset-sum) |
 | [0435-non-overlapping-intervals](https://github.com/burnedpreadator/my-leetcode-solutions/tree/master/0435-non-overlapping-intervals) |
 | [0473-matchsticks-to-square](https://github.com/burnedpreadator/my-leetcode-solutions/tree/master/0473-matchsticks-to-square) |
