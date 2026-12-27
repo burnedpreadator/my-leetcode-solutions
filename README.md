@@ -81,6 +81,7 @@ A collection of my LeetCode solutions, cleanly organized by topic and difficulty
 | [0341-flatten-nested-list-iterator](https://github.com/burnedpreadator/my-leetcode-solutions/tree/master/0341-flatten-nested-list-iterator) |
 | [0417-pacific-atlantic-water-flow](https://github.com/burnedpreadator/my-leetcode-solutions/tree/master/0417-pacific-atlantic-water-flow) |
 | [0785-is-graph-bipartite](https://github.com/burnedpreadator/my-leetcode-solutions/tree/master/0785-is-graph-bipartite) |
+| [0802-find-eventual-safe-states](https://github.com/burnedpreadator/my-leetcode-solutions/tree/master/0802-find-eventual-safe-states) |
 | [0841-keys-and-rooms](https://github.com/burnedpreadator/my-leetcode-solutions/tree/master/0841-keys-and-rooms) |
 ## Matrix
 |  |
@@ -95,6 +96,7 @@ A collection of my LeetCode solutions, cleanly organized by topic and difficulty
 | [0199-binary-tree-right-side-view](https://github.com/burnedpreadator/my-leetcode-solutions/tree/master/0199-binary-tree-right-side-view) |
 | [0417-pacific-atlantic-water-flow](https://github.com/burnedpreadator/my-leetcode-solutions/tree/master/0417-pacific-atlantic-water-flow) |
 | [0785-is-graph-bipartite](https://github.com/burnedpreadator/my-leetcode-solutions/tree/master/0785-is-graph-bipartite) |
+| [0802-find-eventual-safe-states](https://github.com/burnedpreadator/my-leetcode-solutions/tree/master/0802-find-eventual-safe-states) |
 | [0841-keys-and-rooms](https://github.com/burnedpreadator/my-leetcode-solutions/tree/master/0841-keys-and-rooms) |
 ## Union-Find
 |  |
@@ -104,6 +106,7 @@ A collection of my LeetCode solutions, cleanly organized by topic and difficulty
 |  |
 | ------- |
 | [0785-is-graph-bipartite](https://github.com/burnedpreadator/my-leetcode-solutions/tree/master/0785-is-graph-bipartite) |
+| [0802-find-eventual-safe-states](https://github.com/burnedpreadator/my-leetcode-solutions/tree/master/0802-find-eventual-safe-states) |
 | [0841-keys-and-rooms](https://github.com/burnedpreadator/my-leetcode-solutions/tree/master/0841-keys-and-rooms) |
 ## Graph Coloring
 |  |
@@ -320,4 +323,16 @@ A collection of my LeetCode solutions, cleanly organized by topic and difficulty
 |  |
 | ------- |
 | [0973-k-closest-points-to-origin](https://github.com/burnedpreadator/my-leetcode-solutions/tree/master/0973-k-closest-points-to-origin) |
+## Topological Sort
+|  |
+| ------- |
+| [0802-find-eventual-safe-states](https://github.com/burnedpreadator/my-leetcode-solutions/tree/master/0802-find-eventual-safe-states) |
+## Kosaraju's Algorithm
+|  |
+| ------- |
+| [0802-find-eventual-safe-states](https://github.com/burnedpreadator/my-leetcode-solutions/tree/master/0802-find-eventual-safe-states) |
+## Tarjan's SCC Algorithm
+|  |
+| ------- |
+| [0802-find-eventual-safe-states](https://github.com/burnedpreadator/my-leetcode-solutions/tree/master/0802-find-eventual-safe-states) |
 <!---LeetCode Topics End-->
