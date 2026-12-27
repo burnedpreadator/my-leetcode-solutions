@@ -28,6 +28,7 @@ A collection of my LeetCode solutions, cleanly organized by topic and difficulty
 | [0704-binary-search](https://github.com/burnedpreadator/my-leetcode-solutions/tree/master/0704-binary-search) |
 | [0875-koko-eating-bananas](https://github.com/burnedpreadator/my-leetcode-solutions/tree/master/0875-koko-eating-bananas) |
 | [0900-rle-iterator](https://github.com/burnedpreadator/my-leetcode-solutions/tree/master/0900-rle-iterator) |
+| [0973-k-closest-points-to-origin](https://github.com/burnedpreadator/my-leetcode-solutions/tree/master/0973-k-closest-points-to-origin) |
 | [1046-last-stone-weight](https://github.com/burnedpreadator/my-leetcode-solutions/tree/master/1046-last-stone-weight) |
 ## Binary Search
 |  |
@@ -44,6 +45,7 @@ A collection of my LeetCode solutions, cleanly organized by topic and difficulty
 | [0004-median-of-two-sorted-arrays](https://github.com/burnedpreadator/my-leetcode-solutions/tree/master/0004-median-of-two-sorted-arrays) |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/burnedpreadator/my-leetcode-solutions/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0169-majority-element](https://github.com/burnedpreadator/my-leetcode-solutions/tree/master/0169-majority-element) |
+| [0973-k-closest-points-to-origin](https://github.com/burnedpreadator/my-leetcode-solutions/tree/master/0973-k-closest-points-to-origin) |
 ## String
 |  |
 | ------- |
@@ -116,6 +118,7 @@ A collection of my LeetCode solutions, cleanly organized by topic and difficulty
 | ------- |
 | [0009-palindrome-number](https://github.com/burnedpreadator/my-leetcode-solutions/tree/master/0009-palindrome-number) |
 | [0062-unique-paths](https://github.com/burnedpreadator/my-leetcode-solutions/tree/master/0062-unique-paths) |
+| [0973-k-closest-points-to-origin](https://github.com/burnedpreadator/my-leetcode-solutions/tree/master/0973-k-closest-points-to-origin) |
 ## Trie
 |  |
 | ------- |
@@ -147,6 +150,7 @@ A collection of my LeetCode solutions, cleanly organized by topic and difficulty
 | [0435-non-overlapping-intervals](https://github.com/burnedpreadator/my-leetcode-solutions/tree/master/0435-non-overlapping-intervals) |
 | [0452-minimum-number-of-arrows-to-burst-balloons](https://github.com/burnedpreadator/my-leetcode-solutions/tree/master/0452-minimum-number-of-arrows-to-burst-balloons) |
 | [0767-reorganize-string](https://github.com/burnedpreadator/my-leetcode-solutions/tree/master/0767-reorganize-string) |
+| [0973-k-closest-points-to-origin](https://github.com/burnedpreadator/my-leetcode-solutions/tree/master/0973-k-closest-points-to-origin) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -246,6 +250,7 @@ A collection of my LeetCode solutions, cleanly organized by topic and difficulty
 |  |
 | ------- |
 | [0767-reorganize-string](https://github.com/burnedpreadator/my-leetcode-solutions/tree/master/0767-reorganize-string) |
+| [0973-k-closest-points-to-origin](https://github.com/burnedpreadator/my-leetcode-solutions/tree/master/0973-k-closest-points-to-origin) |
 | [1046-last-stone-weight](https://github.com/burnedpreadator/my-leetcode-solutions/tree/master/1046-last-stone-weight) |
 ## Recursion
 |  |
@@ -303,4 +308,16 @@ A collection of my LeetCode solutions, cleanly organized by topic and difficulty
 | ------- |
 | [0146-lru-cache](https://github.com/burnedpreadator/my-leetcode-solutions/tree/master/0146-lru-cache) |
 | [0460-lfu-cache](https://github.com/burnedpreadator/my-leetcode-solutions/tree/master/0460-lfu-cache) |
+## Geometry
+|  |
+| ------- |
+| [0973-k-closest-points-to-origin](https://github.com/burnedpreadator/my-leetcode-solutions/tree/master/0973-k-closest-points-to-origin) |
+## Quickselect
+|  |
+| ------- |
+| [0973-k-closest-points-to-origin](https://github.com/burnedpreadator/my-leetcode-solutions/tree/master/0973-k-closest-points-to-origin) |
+## K-D Tree
+|  |
+| ------- |
+| [0973-k-closest-points-to-origin](https://github.com/burnedpreadator/my-leetcode-solutions/tree/master/0973-k-closest-points-to-origin) |
 <!---LeetCode Topics End-->
