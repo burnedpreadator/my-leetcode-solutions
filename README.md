@@ -11,6 +11,7 @@ A collection of my LeetCode solutions, cleanly organized by topic and difficulty
 | [0014-longest-common-prefix](https://github.com/burnedpreadator/my-leetcode-solutions/tree/master/0014-longest-common-prefix) |
 | [0016-3sum-closest](https://github.com/burnedpreadator/my-leetcode-solutions/tree/master/0016-3sum-closest) |
 | [0018-4sum](https://github.com/burnedpreadator/my-leetcode-solutions/tree/master/0018-4sum) |
+| [0064-minimum-path-sum](https://github.com/burnedpreadator/my-leetcode-solutions/tree/master/0064-minimum-path-sum) |
 | [0079-word-search](https://github.com/burnedpreadator/my-leetcode-solutions/tree/master/0079-word-search) |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/burnedpreadator/my-leetcode-solutions/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/burnedpreadator/my-leetcode-solutions/tree/master/0153-find-minimum-in-rotated-sorted-array) |
@@ -86,6 +87,7 @@ A collection of my LeetCode solutions, cleanly organized by topic and difficulty
 ## Matrix
 |  |
 | ------- |
+| [0064-minimum-path-sum](https://github.com/burnedpreadator/my-leetcode-solutions/tree/master/0064-minimum-path-sum) |
 | [0079-word-search](https://github.com/burnedpreadator/my-leetcode-solutions/tree/master/0079-word-search) |
 | [0417-pacific-atlantic-water-flow](https://github.com/burnedpreadator/my-leetcode-solutions/tree/master/0417-pacific-atlantic-water-flow) |
 ## Breadth-First Search
@@ -158,6 +160,7 @@ A collection of my LeetCode solutions, cleanly organized by topic and difficulty
 |  |
 | ------- |
 | [0062-unique-paths](https://github.com/burnedpreadator/my-leetcode-solutions/tree/master/0062-unique-paths) |
+| [0064-minimum-path-sum](https://github.com/burnedpreadator/my-leetcode-solutions/tree/master/0064-minimum-path-sum) |
 | [0091-decode-ways](https://github.com/burnedpreadator/my-leetcode-solutions/tree/master/0091-decode-ways) |
 | [0416-partition-equal-subset-sum](https://github.com/burnedpreadator/my-leetcode-solutions/tree/master/0416-partition-equal-subset-sum) |
 | [0435-non-overlapping-intervals](https://github.com/burnedpreadator/my-leetcode-solutions/tree/master/0435-non-overlapping-intervals) |
