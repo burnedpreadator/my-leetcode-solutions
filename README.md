@@ -70,6 +70,7 @@ A collection of my LeetCode solutions, cleanly organized by topic and difficulty
 | [0473-matchsticks-to-square](https://github.com/burnedpreadator/my-leetcode-solutions/tree/master/0473-matchsticks-to-square) |
 | [0494-target-sum](https://github.com/burnedpreadator/my-leetcode-solutions/tree/master/0494-target-sum) |
 | [0698-partition-to-k-equal-sum-subsets](https://github.com/burnedpreadator/my-leetcode-solutions/tree/master/0698-partition-to-k-equal-sum-subsets) |
+| [0797-all-paths-from-source-to-target](https://github.com/burnedpreadator/my-leetcode-solutions/tree/master/0797-all-paths-from-source-to-target) |
 | [1079-letter-tile-possibilities](https://github.com/burnedpreadator/my-leetcode-solutions/tree/master/1079-letter-tile-possibilities) |
 | [1286-iterator-for-combination](https://github.com/burnedpreadator/my-leetcode-solutions/tree/master/1286-iterator-for-combination) |
 ## Depth-First Search
@@ -84,6 +85,7 @@ A collection of my LeetCode solutions, cleanly organized by topic and difficulty
 | [0341-flatten-nested-list-iterator](https://github.com/burnedpreadator/my-leetcode-solutions/tree/master/0341-flatten-nested-list-iterator) |
 | [0417-pacific-atlantic-water-flow](https://github.com/burnedpreadator/my-leetcode-solutions/tree/master/0417-pacific-atlantic-water-flow) |
 | [0785-is-graph-bipartite](https://github.com/burnedpreadator/my-leetcode-solutions/tree/master/0785-is-graph-bipartite) |
+| [0797-all-paths-from-source-to-target](https://github.com/burnedpreadator/my-leetcode-solutions/tree/master/0797-all-paths-from-source-to-target) |
 | [0802-find-eventual-safe-states](https://github.com/burnedpreadator/my-leetcode-solutions/tree/master/0802-find-eventual-safe-states) |
 | [0841-keys-and-rooms](https://github.com/burnedpreadator/my-leetcode-solutions/tree/master/0841-keys-and-rooms) |
 ## Matrix
@@ -100,6 +102,7 @@ A collection of my LeetCode solutions, cleanly organized by topic and difficulty
 | [0199-binary-tree-right-side-view](https://github.com/burnedpreadator/my-leetcode-solutions/tree/master/0199-binary-tree-right-side-view) |
 | [0417-pacific-atlantic-water-flow](https://github.com/burnedpreadator/my-leetcode-solutions/tree/master/0417-pacific-atlantic-water-flow) |
 | [0785-is-graph-bipartite](https://github.com/burnedpreadator/my-leetcode-solutions/tree/master/0785-is-graph-bipartite) |
+| [0797-all-paths-from-source-to-target](https://github.com/burnedpreadator/my-leetcode-solutions/tree/master/0797-all-paths-from-source-to-target) |
 | [0802-find-eventual-safe-states](https://github.com/burnedpreadator/my-leetcode-solutions/tree/master/0802-find-eventual-safe-states) |
 | [0841-keys-and-rooms](https://github.com/burnedpreadator/my-leetcode-solutions/tree/master/0841-keys-and-rooms) |
 ## Union-Find
@@ -110,6 +113,7 @@ A collection of my LeetCode solutions, cleanly organized by topic and difficulty
 |  |
 | ------- |
 | [0785-is-graph-bipartite](https://github.com/burnedpreadator/my-leetcode-solutions/tree/master/0785-is-graph-bipartite) |
+| [0797-all-paths-from-source-to-target](https://github.com/burnedpreadator/my-leetcode-solutions/tree/master/0797-all-paths-from-source-to-target) |
 | [0802-find-eventual-safe-states](https://github.com/burnedpreadator/my-leetcode-solutions/tree/master/0802-find-eventual-safe-states) |
 | [0841-keys-and-rooms](https://github.com/burnedpreadator/my-leetcode-solutions/tree/master/0841-keys-and-rooms) |
 ## Graph Coloring
@@ -351,4 +355,8 @@ A collection of my LeetCode solutions, cleanly organized by topic and difficulty
 |  |
 | ------- |
 | [0881-boats-to-save-people](https://github.com/burnedpreadator/my-leetcode-solutions/tree/master/0881-boats-to-save-people) |
+## Directed Acyclic Graph
+|  |
+| ------- |
+| [0797-all-paths-from-source-to-target](https://github.com/burnedpreadator/my-leetcode-solutions/tree/master/0797-all-paths-from-source-to-target) |
 <!---LeetCode Topics End-->
