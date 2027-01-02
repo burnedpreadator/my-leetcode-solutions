@@ -28,6 +28,7 @@ A collection of my LeetCode solutions, cleanly organized by topic and difficulty
 | [0698-partition-to-k-equal-sum-subsets](https://github.com/burnedpreadator/my-leetcode-solutions/tree/master/0698-partition-to-k-equal-sum-subsets) |
 | [0704-binary-search](https://github.com/burnedpreadator/my-leetcode-solutions/tree/master/0704-binary-search) |
 | [0875-koko-eating-bananas](https://github.com/burnedpreadator/my-leetcode-solutions/tree/master/0875-koko-eating-bananas) |
+| [0881-boats-to-save-people](https://github.com/burnedpreadator/my-leetcode-solutions/tree/master/0881-boats-to-save-people) |
 | [0900-rle-iterator](https://github.com/burnedpreadator/my-leetcode-solutions/tree/master/0900-rle-iterator) |
 | [0973-k-closest-points-to-origin](https://github.com/burnedpreadator/my-leetcode-solutions/tree/master/0973-k-closest-points-to-origin) |
 | [1046-last-stone-weight](https://github.com/burnedpreadator/my-leetcode-solutions/tree/master/1046-last-stone-weight) |
@@ -145,6 +146,7 @@ A collection of my LeetCode solutions, cleanly organized by topic and difficulty
 | [0016-3sum-closest](https://github.com/burnedpreadator/my-leetcode-solutions/tree/master/0016-3sum-closest) |
 | [0018-4sum](https://github.com/burnedpreadator/my-leetcode-solutions/tree/master/0018-4sum) |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/burnedpreadator/my-leetcode-solutions/tree/master/0019-remove-nth-node-from-end-of-list) |
+| [0881-boats-to-save-people](https://github.com/burnedpreadator/my-leetcode-solutions/tree/master/0881-boats-to-save-people) |
 ## Sorting
 |  |
 | ------- |
@@ -155,6 +157,7 @@ A collection of my LeetCode solutions, cleanly organized by topic and difficulty
 | [0435-non-overlapping-intervals](https://github.com/burnedpreadator/my-leetcode-solutions/tree/master/0435-non-overlapping-intervals) |
 | [0452-minimum-number-of-arrows-to-burst-balloons](https://github.com/burnedpreadator/my-leetcode-solutions/tree/master/0452-minimum-number-of-arrows-to-burst-balloons) |
 | [0767-reorganize-string](https://github.com/burnedpreadator/my-leetcode-solutions/tree/master/0767-reorganize-string) |
+| [0881-boats-to-save-people](https://github.com/burnedpreadator/my-leetcode-solutions/tree/master/0881-boats-to-save-people) |
 | [0973-k-closest-points-to-origin](https://github.com/burnedpreadator/my-leetcode-solutions/tree/master/0973-k-closest-points-to-origin) |
 ## Dynamic Programming
 |  |
@@ -217,6 +220,7 @@ A collection of my LeetCode solutions, cleanly organized by topic and difficulty
 | [0435-non-overlapping-intervals](https://github.com/burnedpreadator/my-leetcode-solutions/tree/master/0435-non-overlapping-intervals) |
 | [0452-minimum-number-of-arrows-to-burst-balloons](https://github.com/burnedpreadator/my-leetcode-solutions/tree/master/0452-minimum-number-of-arrows-to-burst-balloons) |
 | [0767-reorganize-string](https://github.com/burnedpreadator/my-leetcode-solutions/tree/master/0767-reorganize-string) |
+| [0881-boats-to-save-people](https://github.com/burnedpreadator/my-leetcode-solutions/tree/master/0881-boats-to-save-people) |
 ## Tree
 |  |
 | ------- |
@@ -338,4 +342,8 @@ A collection of my LeetCode solutions, cleanly organized by topic and difficulty
 |  |
 | ------- |
 | [0802-find-eventual-safe-states](https://github.com/burnedpreadator/my-leetcode-solutions/tree/master/0802-find-eventual-safe-states) |
+## Timsort
+|  |
+| ------- |
+| [0881-boats-to-save-people](https://github.com/burnedpreadator/my-leetcode-solutions/tree/master/0881-boats-to-save-people) |
 <!---LeetCode Topics End-->
